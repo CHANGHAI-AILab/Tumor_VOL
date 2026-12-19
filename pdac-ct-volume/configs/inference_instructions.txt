@@ -1,0 +1,11 @@
+Use only approved weights. Run from pdac-ct-volume/ in the activated environment.
+Set nnUNet_results to the absolute directory containing Dataset024_tumor.
+Paths in inference_information.json are relative to nnUNet_results.
+INPUT_FOLDER must contain one <case>_0000.nii.gz CT per case.
+OUTPUT_FOLDER must not already exist. Keep both outside the repository.
+
+python tools/verify_weights.py "$nnUNet_results"
+bash scripts/run_inference.sh "$INPUT_FOLDER" "$OUTPUT_FOLDER"
+
+The wrapper runs nnUNetv2_predict (folds 0 through 4, checkpoint_final.pth),
+nnUNetv2_apply_postprocessing and label-1 measurement. Review all masks.

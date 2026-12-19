@@ -1,0 +1,18 @@
+name: pdac-ct-volume
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  # Proposed inference target for compatible NVIDIA hardware, not training provenance.
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - torch==2.4.0+cu121
+      - torchvision==0.19.0+cu121
+      - nnunetv2==2.5.1
+      - dynamic-network-architectures==0.3.1
+      - numpy==1.26.4
+      - scipy==1.14.1
+      - pandas==2.2.3
+      - scikit-learn==1.5.2
+      - SimpleITK==2.5.5
+      - pytest==8.3.5

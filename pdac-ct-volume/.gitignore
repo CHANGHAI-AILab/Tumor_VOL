@@ -1,0 +1,18 @@
+# Allowlist: code and documentation only. Data, tables and results are never tracked.
+*
+!*/
+!.gitignore
+!.githooks/pre-commit
+!README.md
+!LICENSE
+!CITATION.cff
+!environment.yml
+!configs/*.md
+!configs/weights.sha256
+!configs/inference_information.json
+!configs/inference_instructions.txt
+!pdac_volume/*.py
+!scripts/*.py
+!scripts/*.sh
+!tests/*.py
+!tools/*.py
